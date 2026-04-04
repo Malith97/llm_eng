@@ -8,6 +8,16 @@ It is designed not only as a code repository, but also as a structured learning 
 
 ---
 
+## Highlights
+
+- Modular Terraform design for reusable infrastructure provisioning
+- Dynamic Ansible inventory generation from Terraform outputs
+- CI/CD-driven infrastructure execution using Jenkins and GitHub Actions
+- Structured automation for AWS, Azure, Kubernetes, and Docker workflows
+- Practical use of LLMs to accelerate DevOps engineering and learning
+
+---
+
 ## Purpose
 
 The goal of this repository is to keep my DevOps work organized in a way that is:
